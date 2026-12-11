@@ -38,5 +38,5 @@ Sudah diuji: validasi data kosong, tombol Simpan dan Batal, tombol Back, tombol 
 3. Hubungkan HP Android (USB debugging aktif) atau pakai emulator.
 4. Klik tombol Run.
 
-! [Form] (PM-android(1).jpeg)
-! [Form] (PM-android(2).jpeg)
+<img src="PM-android(1).jpeg" width="250">
+<img src="PM-android(2).jpeg" width="250">
